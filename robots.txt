@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://8dfmgbm6s6-glitch.github.io/sitemap.xml
